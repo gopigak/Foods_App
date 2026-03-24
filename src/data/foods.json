@@ -1,0 +1,128 @@
+[
+  {
+    "id": 1,
+    "name": "Idli",
+    "price": 40,
+    "category": "South Indian",
+    "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0"
+  },
+  {
+    "id": 2,
+    "name": "Dosa",
+    "price": 60,
+    "category": "South Indian",
+    "image": "https://images.unsplash.com/photo-1630383249896-424e482df921"
+  },
+  {
+    "id": 3,
+    "name": "Masala Dosa",
+    "price": 80,
+    "category": "South Indian",
+    "image": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976"
+  },
+  {
+    "id": 4,
+    "name": "Pongal",
+    "price": 70,
+    "category": "South Indian",
+    "image": "https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56"
+  },
+  {
+    "id": 5,
+    "name": "Vada",
+    "price": 30,
+    "category": "South Indian",
+    "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950"
+  },
+  {
+    "id": 6,
+    "name": "Upma",
+    "price": 50,
+    "category": "South Indian",
+    "image": "https://images.unsplash.com/photo-1617191519105-d07b98b10de6"
+  },
+  {
+    "id": 7,
+    "name": "Appam",
+    "price": 60,
+    "category": "South Indian",
+    "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7"
+  },
+  {
+    "id": 8,
+    "name": "Puttu",
+    "price": 70,
+    "category": "South Indian",
+    "image": "https://images.unsplash.com/photo-1627308595229-7830a5c91f9f"
+  },
+  {
+    "id": 9,
+    "name": "Idiyappam",
+    "price": 65,
+    "category": "South Indian",
+    "image": "https://images.unsplash.com/photo-1626078299039-4f1c0c1d7cc7"
+  },
+  {
+    "id": 10,
+    "name": "Rava Dosa",
+    "price": 90,
+    "category": "South Indian",
+    "image": "https://images.unsplash.com/photo-1668236543260-9b9c4d3c9f41"
+  },
+
+  { "id": 21, "name": "Butter Chicken", "price": 220, "category": "North Indian", "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398" },
+  { "id": 22, "name": "Paneer Butter Masala", "price": 180, "category": "North Indian", "image": "https://images.unsplash.com/photo-1631452180539-96aca7d48617" },
+  { "id": 23, "name": "Naan", "price": 40, "category": "North Indian", "image": "https://images.unsplash.com/photo-1628294896516-8d8e1b92d1e9" },
+  { "id": 24, "name": "Roti", "price": 30, "category": "North Indian", "image": "https://images.unsplash.com/photo-1626078299039-4f1c0c1d7cc7" },
+  { "id": 25, "name": "Chicken Biryani", "price": 200, "category": "North Indian", "image": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0" },
+  { "id": 26, "name": "Veg Biryani", "price": 160, "category": "North Indian", "image": "https://images.unsplash.com/photo-1604908554007-3cfc5e6a0c2c" },
+  { "id": 27, "name": "Chole Bhature", "price": 120, "category": "North Indian", "image": "https://images.unsplash.com/photo-1626078299314-ef6b2a1c9b36" },
+  { "id": 28, "name": "Rajma Chawal", "price": 130, "category": "North Indian", "image": "https://images.unsplash.com/photo-1628294896745-4f4f2f0dcb64" },
+  { "id": 29, "name": "Aloo Paratha", "price": 90, "category": "North Indian", "image": "https://images.unsplash.com/photo-1626078298990-2e0c5f7b1c0c" },
+  { "id": 30, "name": "Palak Paneer", "price": 170, "category": "North Indian", "image": "https://images.unsplash.com/photo-1633945274243-1d7b6a1b1f2c" },
+
+  { "id": 31, "name": "Fried Rice", "price": 150, "category": "Chinese", "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b" },
+  { "id": 32, "name": "Noodles", "price": 140, "category": "Chinese", "image": "https://images.unsplash.com/photo-1617196034183-421b4917c92d" },
+  { "id": 33, "name": "Manchurian", "price": 160, "category": "Chinese", "image": "https://images.unsplash.com/photo-1625944525533-473f1a3e5e5c" },
+  { "id": 34, "name": "Spring Rolls", "price": 130, "category": "Chinese", "image": "https://images.unsplash.com/photo-1604908176997-431c3e6f7b1b" },
+  { "id": 35, "name": "Schezwan Rice", "price": 170, "category": "Chinese", "image": "https://images.unsplash.com/photo-1625944525601-4c1a2c8d5b8f" },
+  { "id": 36, "name": "Chilli Chicken", "price": 190, "category": "Chinese", "image": "https://images.unsplash.com/photo-1606755962773-d324e0a13086" },
+  { "id": 37, "name": "Sweet Corn Soup", "price": 120, "category": "Chinese", "image": "https://images.unsplash.com/photo-1604908177331-2f3c2e1f1b16" },
+  { "id": 38, "name": "Dumplings", "price": 180, "category": "Chinese", "image": "https://images.unsplash.com/photo-1601050690117-3e9a1f93b1d1" },
+  { "id": 39, "name": "Chow Mein", "price": 150, "category": "Chinese", "image": "https://images.unsplash.com/photo-1613145993481-0b7c0e3c6e57" },
+  { "id": 40, "name": "Hot and Sour Soup", "price": 130, "category": "Chinese", "image": "https://images.unsplash.com/photo-1550547660-d9450f859349" },
+
+  { "id": 41, "name": "Margherita Pizza", "price": 250, "category": "Italian", "image": "https://images.unsplash.com/photo-1601924582975-7e2c0b6f7c5d" },
+  { "id": 42, "name": "Pepperoni Pizza", "price": 300, "category": "Italian", "image": "https://images.unsplash.com/photo-1548365328-5b849c2c5d6c" },
+  { "id": 43, "name": "Veg Pizza", "price": 270, "category": "Italian", "image": "https://images.unsplash.com/photo-1594007654729-407eedc4be65" },
+  { "id": 44, "name": "Pasta Alfredo", "price": 220, "category": "Italian", "image": "https://images.unsplash.com/photo-1621996346565-e3dbc353d2e5" },
+  { "id": 45, "name": "Lasagna", "price": 280, "category": "Italian", "image": "https://images.unsplash.com/photo-1603079848410-9d4c8e8b3c4f" },
+  { "id": 46, "name": "Garlic Bread", "price": 120, "category": "Italian", "image": "https://images.unsplash.com/photo-1608198093002-ad4e005484ec" },
+  { "id": 47, "name": "Spaghetti", "price": 200, "category": "Italian", "image": "https://images.unsplash.com/photo-1625944525533-473f1a3e5e5c" },
+  { "id": 48, "name": "Risotto", "price": 260, "category": "Italian", "image": "https://images.unsplash.com/photo-1625944525601-4c1a2c8d5b8f" },
+  { "id": 49, "name": "Bruschetta", "price": 140, "category": "Italian", "image": "https://images.unsplash.com/photo-1604908176997-431c3e6f7b1b" },
+  { "id": 50, "name": "Tiramisu", "price": 200, "category": "Italian", "image": "https://images.unsplash.com/photo-1604908177331-2f3c2e1f1b16" },
+
+  { "id": 51, "name": "Samosa", "price": 20, "category": "Snacks", "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950" },
+  { "id": 52, "name": "Pani Puri", "price": 30, "category": "Snacks", "image": "https://images.unsplash.com/photo-1626132647523-66f5bfbc1d51" },
+  { "id": 53, "name": "French Fries", "price": 90, "category": "Snacks", "image": "https://images.unsplash.com/photo-1550547660-d9450f859349" },
+  { "id": 54, "name": "Burger", "price": 120, "category": "Snacks", "image": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d" },
+  { "id": 55, "name": "Sandwich", "price": 80, "category": "Snacks", "image": "https://images.unsplash.com/photo-1553909489-cd47e0ef937f" },
+  { "id": 56, "name": "Popcorn", "price": 40, "category": "Snacks", "image": "https://images.unsplash.com/photo-1587049352851-8d4e89133924" },
+  { "id": 57, "name": "Nachos", "price": 130, "category": "Snacks", "image": "https://images.unsplash.com/photo-1604908177331-2f3c2e1f1b16" },
+  { "id": 58, "name": "Maggi", "price": 50, "category": "Snacks", "image": "https://images.unsplash.com/photo-1625944525601-4c1a2c8d5b8f" },
+  { "id": 59, "name": "Chicken Wings", "price": 200, "category": "Snacks", "image": "https://images.unsplash.com/photo-1606755962773-d324e0a13086" },
+  { "id": 60, "name": "Cheese Balls", "price": 110, "category": "Snacks", "image": "https://images.unsplash.com/photo-1605478580703-3e62b4d7e0a4" },
+
+  { "id": 61, "name": "Gulab Jamun", "price": 60, "category": "Dessert", "image": "https://images.unsplash.com/photo-1626078299039-4f1c0c1d7cc7" },
+  { "id": 62, "name": "Chocolate Cake", "price": 150, "category": "Dessert", "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587" },
+
+  { "id": 71, "name": "Vanilla Ice Cream", "price": 80, "category": "Ice Cream", "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb" },
+  { "id": 72, "name": "Chocolate Ice Cream", "price": 90, "category": "Ice Cream", "image": "https://images.unsplash.com/photo-1570197788417-0e82375c9371" },
+
+  { "id": 81, "name": "Orange Juice", "price": 70, "category": "Juice", "image": "https://images.unsplash.com/photo-1600271886742-f049cd5bba42" },
+  { "id": 82, "name": "Mango Juice", "price": 90, "category": "Juice", "image": "https://images.unsplash.com/photo-1622597467836-f3285f2131b5" }
+
+
+
+]
